@@ -6,9 +6,9 @@
     <title>MeenDev — The Works · Alameen Ahmed</title>
     <meta
       name="description"
-      content="The works of Alameen Ahmed (MeenDev) — a multidisciplinary portfolio of six digital products: MeenTV, Veyora Properties, Meen Cosmos, Ninetyfall, Nature's Herbal Remedies and Morrow Coffee Co."
+      content="A cinematic portfolio by Alameen Ahmed (MeenDev): six digital products across media, real estate, space, brand and commerce — MeenTV, Veyora Properties, Meen Cosmos, Ninetyfall, Nature's Herbal Remedies and Morrow Coffee Co."
     />
-    <meta name="theme-color" content="#F2F2F2" />
+    <meta name="theme-color" content="#0b0e14" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0D'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23F2F2F2' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E"
@@ -21,399 +21,219 @@
     />
     <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
-  <body data-tint="none">
-    <a class="skip-link" href="#work">Skip to selected work</a>
+  <body>
+    <a class="skip-link" href="#meentv">Skip to the chapters</a>
     <div class="paper-grain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
     <!-- ══════════════════════════ TOP BAR ══════════════════════════ -->
-    <header class="topbar">
+    <header class="topbar" id="topbar">
       <a class="wordmark" href="#top">MeenDev<span>.</span></a>
       <div class="topbar-meta mono">
         <span class="status"><span class="status-dot" aria-hidden="true"></span>Open for work</span>
         <span class="topbar-sep" aria-hidden="true">/</span>
-        <span>Portfolio · Vol. 01</span>
+        <span>Six chapters</span>
       </div>
     </header>
 
+    <!-- ══════════════════════════ CHAPTER RAIL ══════════════════════════ -->
+    <nav class="rail" id="rail" aria-label="Project chapters">
+      <a class="rail-item" href="#meentv" data-rail="meentv"><span class="rail-num mono">01</span><span class="rail-name mono">MeenTV</span></a>
+      <a class="rail-item" href="#veyora" data-rail="veyora"><span class="rail-num mono">02</span><span class="rail-name mono">Veyora</span></a>
+      <a class="rail-item" href="#cosmos" data-rail="cosmos"><span class="rail-num mono">03</span><span class="rail-name mono">Meen Cosmos</span></a>
+      <a class="rail-item" href="#ninetyfall" data-rail="ninetyfall"><span class="rail-num mono">04</span><span class="rail-name mono">Ninetyfall</span></a>
+      <a class="rail-item" href="#herbal" data-rail="herbal"><span class="rail-num mono">05</span><span class="rail-name mono">Nature&rsquo;s Herbal</span></a>
+      <a class="rail-item" href="#morrow" data-rail="morrow"><span class="rail-num mono">06</span><span class="rail-name mono">Morrow Coffee</span></a>
+    </nav>
+
     <main id="top">
       <!-- ══════════════════════════ HERO ══════════════════════════ -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-grid">
-          <div class="hero-left">
-            <p class="eyebrow mono">Multidisciplinary portfolio — 2026</p>
-            <h1 class="hero-title" id="hero-title">
-              <span class="hero-line">The</span>
-              <span class="hero-line"><em>Works</em>.</span>
-            </h1>
-            <p class="hero-lede">
-              Six digital products across media, real estate, space, brand and
-              commerce — designed and built by <strong>Alameen Ahmed</strong>,
-              a developer and Computer Science student working as
-              <strong>MeenDev</strong>.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-solid" href="#work">Enter the archive</a>
-              <a class="btn btn-line" href="#about">About the maker</a>
-            </div>
-            <dl class="hero-figures mono">
-              <div><dt>Projects</dt><dd>06</dd></div>
-              <div><dt>Live products</dt><dd>03</dd></div>
-              <div><dt>Experience</dt><dd>1.5 yrs</dd></div>
-            </dl>
-          </div>
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/img/hero.jpg" alt="" fetchpriority="high" />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
 
-          <div class="hero-right">
-            <div class="cluster-stage">
-              <div class="cluster" id="cluster">
-                <button class="cluster-node" type="button" data-project="meentv" style="--x: 12%; --y: 18%; --z: 40px; --s: 1">
-                  <span class="mono">01</span>MeenTV
-                </button>
-                <button class="cluster-node" type="button" data-project="veyora" style="--x: 52%; --y: 6%; --z: -20px; --s: 0.92">
-                  <span class="mono">02</span>Veyora<span class="node-light">Properties</span>
-                </button>
-                <button class="cluster-node" type="button" data-project="cosmos" style="--x: 4%; --y: 46%; --z: 90px; --s: 1.06">
-                  <span class="mono">03</span>Meen Cosmos
-                </button>
-                <button class="cluster-node" type="button" data-project="ninetyfall" style="--x: 58%; --y: 40%; --z: 10px; --s: 1">
-                  <span class="mono">04</span>Ninetyfall
-                </button>
-                <button class="cluster-node" type="button" data-project="herbal" style="--x: 16%; --y: 70%; --z: -30px; --s: 0.9">
-                  <span class="mono">05</span>Nature&rsquo;s Herbal
-                </button>
-                <button class="cluster-node" type="button" data-project="morrow" style="--x: 50%; --y: 76%; --z: 60px; --s: 1">
-                  <span class="mono">06</span>Morrow Coffee
-                </button>
-              </div>
-              <div class="cluster-crosshair" aria-hidden="true"></div>
-            </div>
-            <p class="cluster-hint mono">Hover to orbit &middot; select a name to open it</p>
+        <div class="hero-inner" id="heroInner">
+          <p class="eyebrow mono">Alameen Ahmed — MeenDev</p>
+          <h1 class="hero-title" id="hero-title">The <em>Works</em>.</h1>
+          <p class="hero-lede">
+            Six digital products across media, real estate, space, brand and
+            commerce — a single continuous ride through the work.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#meentv">Start the ride</a>
+            <a class="btn btn-line btn-line--light" href="#about">About the maker</a>
           </div>
         </div>
 
-        <div class="hero-trace" aria-hidden="true"><span></span></div>
+        <div class="hero-foot mono">
+          <span>Scroll to drive</span>
+          <span>06 chapters &middot; 2026</span>
+        </div>
+        <span class="scroll-cue" aria-hidden="true"></span>
       </section>
 
-      <!-- ══════════════════════════ WORK ══════════════════════════ -->
-      <section class="work" id="work" aria-labelledby="work-title">
-        <header class="section-head">
-          <p class="eyebrow mono">Index / Selected work</p>
-          <h2 class="section-title" id="work-title">The <em>Archive</em></h2>
-          <p class="section-note">
-            Six builds, six industries. Open any strip for the technical spec and
-            the story behind it.
-          </p>
-        </header>
+      <!-- ══════════════════════════ 01 MEENTV ══════════════════════════ -->
+      <section class="scene" id="meentv" data-scene aria-labelledby="title-meentv">
+        <div class="scene-media" aria-hidden="true">
+          <img src="assets/img/meentv.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <div class="scene-head">
+            <p class="scene-chapter mono"><span>Chapter 01</span><span class="muted">/ 06</span></p>
+            <h2 class="scene-title" id="title-meentv">MeenTV</h2>
+            <p class="scene-desc">A streaming catalogue and player interface built for browsing shows without the noise.</p>
+          </div>
+          <div class="scene-foot">
+            <dl class="scene-specs mono">
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Status</dt><dd>Shipped</dd></div>
+            </dl>
+            <div class="scene-actions">
+              <button class="btn btn-solid" type="button" data-sheet="meentv" aria-haspopup="dialog">Read case study</button>
+              <a class="btn btn-line" href="https://github.com/Meentv" target="_blank" rel="noopener">Repository ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <ol class="strips">
-          <!-- ─── 01 MEENTV ─── -->
-          <li class="strip" data-project="meentv" data-tint="tint-meentv">
-            <div class="strip-media" aria-hidden="true">
-              <img src="assets/img/meentv.jpg" alt="" loading="lazy" decoding="async" />
+      <!-- ══════════════════════════ 02 VEYORA ══════════════════════════ -->
+      <section class="scene" id="veyora" data-scene aria-labelledby="title-veyora">
+        <div class="scene-media" aria-hidden="true">
+          <img src="assets/img/veyora.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <div class="scene-head">
+            <p class="scene-chapter mono"><span>Chapter 02</span><span class="muted">/ 06</span></p>
+            <h2 class="scene-title" id="title-veyora">Veyora Properties</h2>
+            <p class="scene-desc">A premium international property platform: listings, galleries, search, favourites and enquiries.</p>
+          </div>
+          <div class="scene-foot">
+            <dl class="scene-specs mono">
+              <div><dt>Stack</dt><dd>React · Vite · CSS</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Status</dt><dd><a href="https://veyora-properties.vercel.app" target="_blank" rel="noopener">Live</a></dd></div>
+            </dl>
+            <div class="scene-actions">
+              <button class="btn btn-solid" type="button" data-sheet="veyora" aria-haspopup="dialog">Read case study</button>
+              <a class="btn btn-line" href="https://veyora-properties.vercel.app" target="_blank" rel="noopener">Live site ↗</a>
             </div>
-            <div class="strip-row">
-              <span class="strip-num mono">01</span>
-              <button class="strip-trigger" type="button" aria-expanded="false" aria-controls="panel-meentv" aria-describedby="desc-meentv">
-                <span class="strip-title" id="title-meentv">MeenTV</span>
-                <span class="strip-desc" id="desc-meentv">A streaming catalogue and player interface built for browsing shows without the noise.</span>
-              </button>
-              <div class="strip-actions mono">
-                <a class="strip-link" href="#panel-meentv" data-case="meentv">View case study</a>
-                <a class="strip-link strip-link--gh" href="https://github.com/Meentv" target="_blank" rel="noopener">Explore repository</a>
-              </div>
-              <span class="strip-mark" aria-hidden="true"></span>
-            </div>
-            <div class="strip-panel" id="panel-meentv" role="region" aria-labelledby="title-meentv" hidden>
-              <div class="panel-spec">
-                <p class="spec-label mono">Technical spec</p>
-                <dl>
-                  <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
-                  <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
-                  <div><dt>Year</dt><dd>2026</dd></div>
-                  <div><dt>Language</dt><dd>JavaScript</dd></div>
-                  <div><dt>Status</dt><dd>Shipped</dd></div>
-                </dl>
-              </div>
-              <div class="panel-body">
-                <p class="kicker mono">Case study — media</p>
-                <h3>Television, without the noise.</h3>
-                <p>
-                  MeenTV is my take on the streaming interface: a catalogue built
-                  to stay legible under heavy artwork, a player surface that
-                  recedes once you press play, and a layout that keeps its rhythm
-                  from phone to desktop.
-                </p>
-                <p>
-                  Most of the work was restraint — fewer competing accents, one
-                  strong type hierarchy, and motion that only ever explains where
-                  something came from.
-                </p>
-                <ul class="scope">
-                  <li>Art direction &amp; layout system</li>
-                  <li>Catalogue and player surfaces</li>
-                  <li>Responsive breakpoints</li>
-                </ul>
-              </div>
-            </div>
-            <span class="lang-pill mono" aria-hidden="true">JavaScript</span>
-          </li>
+          </div>
+        </div>
+      </section>
 
-          <!-- ─── 02 VEYORA ─── -->
-          <li class="strip" data-project="veyora" data-tint="tint-veyora">
-            <div class="strip-media" aria-hidden="true">
-              <img src="assets/img/veyora.jpg" alt="" loading="lazy" decoding="async" />
+      <!-- ══════════════════════════ 03 COSMOS ══════════════════════════ -->
+      <section class="scene" id="cosmos" data-scene aria-labelledby="title-cosmos">
+        <div class="scene-media" aria-hidden="true">
+          <img src="assets/img/cosmos.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <div class="scene-head">
+            <p class="scene-chapter mono"><span>Chapter 03</span><span class="muted">/ 06</span></p>
+            <h2 class="scene-title" id="title-cosmos">Meen Cosmos</h2>
+            <p class="scene-desc">An editorial exploration of space told through physics, light and scale.</p>
+          </div>
+          <div class="scene-foot">
+            <dl class="scene-specs mono">
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Concept &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Status</dt><dd>Shipped</dd></div>
+            </dl>
+            <div class="scene-actions">
+              <button class="btn btn-solid" type="button" data-sheet="cosmos" aria-haspopup="dialog">Read case study</button>
+              <a class="btn btn-line" href="https://github.com/Meentv" target="_blank" rel="noopener">Repository ↗</a>
             </div>
-            <div class="strip-row">
-              <span class="strip-num mono">02</span>
-              <button class="strip-trigger" type="button" aria-expanded="false" aria-controls="panel-veyora" aria-describedby="desc-veyora">
-                <span class="strip-title" id="title-veyora">Veyora Properties</span>
-                <span class="strip-desc" id="desc-veyora">A premium international property platform: listings, galleries, search, favourites and enquiries.</span>
-              </button>
-              <div class="strip-actions mono">
-                <a class="strip-link" href="#panel-veyora" data-case="veyora">View case study</a>
-                <a class="strip-link strip-link--gh" href="https://github.com/Meentv/veyora-properties" target="_blank" rel="noopener">Explore repository</a>
-              </div>
-              <span class="strip-mark" aria-hidden="true"></span>
-            </div>
-            <div class="strip-panel" id="panel-veyora" role="region" aria-labelledby="title-veyora" hidden>
-              <div class="panel-spec">
-                <p class="spec-label mono">Technical spec</p>
-                <dl>
-                  <div><dt>Stack</dt><dd>React · Vite · CSS</dd></div>
-                  <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
-                  <div><dt>Year</dt><dd>2026</dd></div>
-                  <div><dt>Language</dt><dd>JavaScript</dd></div>
-                  <div><dt>Status</dt><dd><a href="https://veyora-properties.vercel.app" target="_blank" rel="noopener">Live</a></dd></div>
-                </dl>
-              </div>
-              <div class="panel-body">
-                <p class="kicker mono">Case study — real estate</p>
-                <h3>Property search that feels like a gallery.</h3>
-                <p>
-                  Veyora is a premium international property platform built with
-                  React and Vite — listings, galleries, search, saved favourites
-                  and enquiry flows.
-                </p>
-                <p>
-                  The design problem was trust: a buyer has to feel the calibre of
-                  a home before they read a line of specification. So photography
-                  leads, the interface stays quiet, and every filter sits one
-                  glance away.
-                </p>
-                <ul class="scope">
-                  <li>Listings &amp; image galleries</li>
-                  <li>Search, filters &amp; favourites</li>
-                  <li>Enquiry flow</li>
-                </ul>
-              </div>
-            </div>
-            <span class="lang-pill mono" aria-hidden="true">JavaScript</span>
-          </li>
+          </div>
+        </div>
+      </section>
 
-          <!-- ─── 03 COSMOS ─── -->
-          <li class="strip" data-project="cosmos" data-tint="tint-cosmos">
-            <div class="strip-media" aria-hidden="true">
-              <img src="assets/img/cosmos.jpg" alt="" loading="lazy" decoding="async" />
+      <!-- ══════════════════════════ 04 NINETYFALL ══════════════════════════ -->
+      <section class="scene" id="ninetyfall" data-scene aria-labelledby="title-ninetyfall">
+        <div class="scene-media" aria-hidden="true">
+          <img src="assets/img/ninetyfall.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <div class="scene-head">
+            <p class="scene-chapter mono"><span>Chapter 04</span><span class="muted">/ 06</span></p>
+            <h2 class="scene-title" id="title-ninetyfall">Ninetyfall</h2>
+            <p class="scene-desc">An independent brand experience built as one continuous narrative.</p>
+          </div>
+          <div class="scene-foot">
+            <dl class="scene-specs mono">
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Art direction &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Status</dt><dd>Shipped</dd></div>
+            </dl>
+            <div class="scene-actions">
+              <button class="btn btn-solid" type="button" data-sheet="ninetyfall" aria-haspopup="dialog">Read case study</button>
+              <a class="btn btn-line" href="https://github.com/Meentv" target="_blank" rel="noopener">Repository ↗</a>
             </div>
-            <div class="strip-row">
-              <span class="strip-num mono">03</span>
-              <button class="strip-trigger" type="button" aria-expanded="false" aria-controls="panel-cosmos" aria-describedby="desc-cosmos">
-                <span class="strip-title" id="title-cosmos">Meen Cosmos</span>
-                <span class="strip-desc" id="desc-cosmos">An editorial exploration of space told through physics, light and scale.</span>
-              </button>
-              <div class="strip-actions mono">
-                <a class="strip-link" href="#panel-cosmos" data-case="cosmos">View case study</a>
-                <a class="strip-link strip-link--gh" href="https://github.com/Meentv" target="_blank" rel="noopener">Explore repository</a>
-              </div>
-              <span class="strip-mark" aria-hidden="true"></span>
-            </div>
-            <div class="strip-panel" id="panel-cosmos" role="region" aria-labelledby="title-cosmos" hidden>
-              <div class="panel-spec">
-                <p class="spec-label mono">Technical spec</p>
-                <dl>
-                  <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
-                  <div><dt>Role</dt><dd>Concept &amp; front-end</dd></div>
-                  <div><dt>Year</dt><dd>2026</dd></div>
-                  <div><dt>Language</dt><dd>JavaScript</dd></div>
-                  <div><dt>Status</dt><dd>Shipped</dd></div>
-                </dl>
-              </div>
-              <div class="panel-body">
-                <p class="kicker mono">Case study — space &amp; science</p>
-                <h3>A study of scale.</h3>
-                <p>
-                  Meen Cosmos is an editorial exploration of space told through
-                  physics rather than science fiction: refraction, distance and
-                  light doing the storytelling.
-                </p>
-                <p>
-                  It is the most experimental of the set — a place to test
-                  typographic scale, long-form reading rhythm, and motion that
-                  stays out of the reader's way.
-                </p>
-                <ul class="scope">
-                  <li>Editorial layout &amp; grid</li>
-                  <li>Long-form type system</li>
-                  <li>Reveal &amp; motion detail</li>
-                </ul>
-              </div>
-            </div>
-            <span class="lang-pill mono" aria-hidden="true">JavaScript</span>
-          </li>
+          </div>
+        </div>
+      </section>
 
-          <!-- ─── 04 NINETYFALL ─── -->
-          <li class="strip" data-project="ninetyfall" data-tint="tint-ninetyfall">
-            <div class="strip-media" aria-hidden="true">
-              <img src="assets/img/ninetyfall.jpg" alt="" loading="lazy" decoding="async" />
+      <!-- ══════════════════════════ 05 NATURE'S HERBAL ══════════════════════════ -->
+      <section class="scene" id="herbal" data-scene aria-labelledby="title-herbal">
+        <div class="scene-media" aria-hidden="true">
+          <img src="assets/img/herbal.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <div class="scene-head">
+            <p class="scene-chapter mono"><span>Chapter 05</span><span class="muted">/ 06</span></p>
+            <h2 class="scene-title" id="title-herbal">Nature&rsquo;s Herbal Remedies</h2>
+            <p class="scene-desc">A responsive herbal storefront where products are filtered by category and the page arrives fast.</p>
+          </div>
+          <div class="scene-foot">
+            <dl class="scene-specs mono">
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Status</dt><dd><a href="https://nature-s-herbal-remedies.vercel.app/" target="_blank" rel="noopener">Live</a></dd></div>
+            </dl>
+            <div class="scene-actions">
+              <button class="btn btn-solid" type="button" data-sheet="herbal" aria-haspopup="dialog">Read case study</button>
+              <a class="btn btn-line" href="https://nature-s-herbal-remedies.vercel.app/" target="_blank" rel="noopener">Live site ↗</a>
             </div>
-            <div class="strip-row">
-              <span class="strip-num mono">04</span>
-              <button class="strip-trigger" type="button" aria-expanded="false" aria-controls="panel-ninetyfall" aria-describedby="desc-ninetyfall">
-                <span class="strip-title" id="title-ninetyfall">Ninetyfall</span>
-                <span class="strip-desc" id="desc-ninetyfall">An independent brand experience built as one continuous narrative.</span>
-              </button>
-              <div class="strip-actions mono">
-                <a class="strip-link" href="#panel-ninetyfall" data-case="ninetyfall">View case study</a>
-                <a class="strip-link strip-link--gh" href="https://github.com/Meentv" target="_blank" rel="noopener">Explore repository</a>
-              </div>
-              <span class="strip-mark" aria-hidden="true"></span>
-            </div>
-            <div class="strip-panel" id="panel-ninetyfall" role="region" aria-labelledby="title-ninetyfall" hidden>
-              <div class="panel-spec">
-                <p class="spec-label mono">Technical spec</p>
-                <dl>
-                  <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
-                  <div><dt>Role</dt><dd>Art direction &amp; front-end</dd></div>
-                  <div><dt>Year</dt><dd>2026</dd></div>
-                  <div><dt>Language</dt><dd>JavaScript</dd></div>
-                  <div><dt>Status</dt><dd>Shipped</dd></div>
-                </dl>
-              </div>
-              <div class="panel-body">
-                <p class="kicker mono">Case study — brand &amp; motion</p>
-                <h3>A single page, with a pulse.</h3>
-                <p>
-                  Ninetyfall is an independent brand experience built as one
-                  continuous narrative — art direction, motion and copy working
-                  as a single gesture instead of a stack of sections.
-                </p>
-                <p>
-                  The build leans on the browser's own timing: scroll-linked
-                  transitions and restrained easing, so the page feels alive
-                  without ever getting in the way of reading it.
-                </p>
-                <ul class="scope">
-                  <li>Art direction &amp; type</li>
-                  <li>Scroll-linked motion</li>
-                  <li>Single-page narrative</li>
-                </ul>
-              </div>
-            </div>
-            <span class="lang-pill mono" aria-hidden="true">JavaScript</span>
-          </li>
+          </div>
+        </div>
+      </section>
 
-          <!-- ─── 05 NATURE'S HERBAL ─── -->
-          <li class="strip" data-project="herbal" data-tint="tint-herbal">
-            <div class="strip-media" aria-hidden="true">
-              <img src="assets/img/herbal.jpg" alt="" loading="lazy" decoding="async" />
+      <!-- ══════════════════════════ 06 MORROW ══════════════════════════ -->
+      <section class="scene" id="morrow" data-scene aria-labelledby="title-morrow">
+        <div class="scene-media" aria-hidden="true">
+          <img src="assets/img/morrow.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <div class="scene-head">
+            <p class="scene-chapter mono"><span>Chapter 06</span><span class="muted">/ 06</span></p>
+            <h2 class="scene-title" id="title-morrow">Morrow Coffee Co.</h2>
+            <p class="scene-desc">A coffee shop storefront with a filterable menu, persistent cart, order flow and private chef booking.</p>
+          </div>
+          <div class="scene-foot">
+            <dl class="scene-specs mono">
+              <div><dt>Stack</dt><dd>React · Vite · TypeScript</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Status</dt><dd><a href="https://morrow-coffee-co-rosy.vercel.app" target="_blank" rel="noopener">Live</a></dd></div>
+            </dl>
+            <div class="scene-actions">
+              <button class="btn btn-solid" type="button" data-sheet="morrow" aria-haspopup="dialog">Read case study</button>
+              <a class="btn btn-line" href="https://morrow-coffee-co-rosy.vercel.app" target="_blank" rel="noopener">Live site ↗</a>
             </div>
-            <div class="strip-row">
-              <span class="strip-num mono">05</span>
-              <button class="strip-trigger" type="button" aria-expanded="false" aria-controls="panel-herbal" aria-describedby="desc-herbal">
-                <span class="strip-title" id="title-herbal">Nature&rsquo;s Herbal Remedies</span>
-                <span class="strip-desc" id="desc-herbal">A responsive herbal storefront where products are filtered by category and the page arrives fast.</span>
-              </button>
-              <div class="strip-actions mono">
-                <a class="strip-link" href="#panel-herbal" data-case="herbal">View case study</a>
-                <a class="strip-link strip-link--gh" href="https://github.com/Meentv/Nature-s-Herbal-Remedies" target="_blank" rel="noopener">Explore repository</a>
-              </div>
-              <span class="strip-mark" aria-hidden="true"></span>
-            </div>
-            <div class="strip-panel" id="panel-herbal" role="region" aria-labelledby="title-herbal" hidden>
-              <div class="panel-spec">
-                <p class="spec-label mono">Technical spec</p>
-                <dl>
-                  <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
-                  <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
-                  <div><dt>Year</dt><dd>2026</dd></div>
-                  <div><dt>Language</dt><dd>HTML</dd></div>
-                  <div><dt>Status</dt><dd><a href="https://nature-s-herbal-remedies.vercel.app/" target="_blank" rel="noopener">Live</a></dd></div>
-                </dl>
-              </div>
-              <div class="panel-body">
-                <p class="kicker mono">Case study — commerce &amp; wellness</p>
-                <h3>Natural medicine, plainly presented.</h3>
-                <p>
-                  A responsive storefront for a herbal remedies brand: products
-                  organised by what they treat, filterable by category, and
-                  readable on the smallest phone in the room.
-                </p>
-                <p>
-                  Built with plain HTML, CSS and JavaScript — no framework —
-                  because much of the audience is on a slow connection and the
-                  page has to arrive quickly.
-                </p>
-                <ul class="scope">
-                  <li>Category filtering</li>
-                  <li>Responsive product grid</li>
-                  <li>Zero-framework performance</li>
-                </ul>
-              </div>
-            </div>
-            <span class="lang-pill mono" aria-hidden="true">HTML</span>
-          </li>
-
-          <!-- ─── 06 MORROW ─── -->
-          <li class="strip" data-project="morrow" data-tint="tint-morrow">
-            <div class="strip-media" aria-hidden="true">
-              <img src="assets/img/morrow.jpg" alt="" loading="lazy" decoding="async" />
-            </div>
-            <div class="strip-row">
-              <span class="strip-num mono">06</span>
-              <button class="strip-trigger" type="button" aria-expanded="false" aria-controls="panel-morrow" aria-describedby="desc-morrow">
-                <span class="strip-title" id="title-morrow">Morrow Coffee Co.</span>
-                <span class="strip-desc" id="desc-morrow">A coffee shop storefront with a filterable menu, persistent cart, order flow and private chef booking.</span>
-              </button>
-              <div class="strip-actions mono">
-                <a class="strip-link" href="#panel-morrow" data-case="morrow">View case study</a>
-                <a class="strip-link strip-link--gh" href="https://github.com/Meentv/Morrow-Coffee-Co" target="_blank" rel="noopener">Explore repository</a>
-              </div>
-              <span class="strip-mark" aria-hidden="true"></span>
-            </div>
-            <div class="strip-panel" id="panel-morrow" role="region" aria-labelledby="title-morrow" hidden>
-              <div class="panel-spec">
-                <p class="spec-label mono">Technical spec</p>
-                <dl>
-                  <div><dt>Stack</dt><dd>React · Vite · TypeScript</dd></div>
-                  <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
-                  <div><dt>Year</dt><dd>2026</dd></div>
-                  <div><dt>Language</dt><dd>TypeScript</dd></div>
-                  <div><dt>Status</dt><dd><a href="https://morrow-coffee-co-rosy.vercel.app" target="_blank" rel="noopener">Live</a></dd></div>
-                </dl>
-              </div>
-              <div class="panel-body">
-                <p class="kicker mono">Case study — hospitality &amp; commerce</p>
-                <h3>A coffee shop that behaves like a shop.</h3>
-                <p>
-                  Morrow Coffee Co. is a full storefront: a filterable menu, a
-                  cart that survives a refresh, a complete order flow and a
-                  private chef booking — built with React, Vite and TypeScript,
-                  with 3D product views.
-                </p>
-                <p>
-                  The brief was warmth with discipline: editorial food
-                  photography, a menu that reads like a menu, and a checkout that
-                  never makes you think twice.
-                </p>
-                <ul class="scope">
-                  <li>Filterable menu &amp; cart state</li>
-                  <li>Order flow &amp; chef booking</li>
-                  <li>3D product views</li>
-                </ul>
-              </div>
-            </div>
-            <span class="lang-pill mono" aria-hidden="true">TypeScript</span>
-          </li>
-        </ol>
+          </div>
+        </div>
       </section>
 
       <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
@@ -423,14 +243,11 @@
             <img src="assets/img/portrait.jpg" alt="Portrait of Alameen Ahmed" loading="lazy" decoding="async" />
             <figcaption class="mono">Alameen Ahmed — MeenDev</figcaption>
           </figure>
-
           <div class="about-body">
             <p class="eyebrow mono">About the maker</p>
-            <h2 class="section-title" id="about-title">
-              Building the web,<br /><em>one detail at a time.</em>
-            </h2>
+            <h2 class="section-title" id="about-title">Building the web,<br /><em>one detail at a time.</em></h2>
             <p>
-              I'm <strong>Alameen Ahmed</strong>, a full-stack developer and
+              I&rsquo;m <strong>Alameen Ahmed</strong>, a full-stack developer and
               Computer Science student working under the name
               <strong>MeenDev</strong>. I build interfaces that feel considered —
               how they read, how fast they arrive, and whether the interaction
@@ -440,9 +257,8 @@
               My work moves between industries on purpose. A property platform,
               a coffee shop, a herbal storefront, a streaming interface: each one
               teaches a different kind of restraint, and each one ends up in this
-              archive.
+              ride.
             </p>
-
             <ul class="skill-list mono" aria-label="Skills and tools">
               <li>HTML5</li>
               <li>CSS3</li>
@@ -457,7 +273,6 @@
               <li>Git &amp; GitHub</li>
               <li>CSS animation</li>
             </ul>
-
             <div class="about-links mono">
               <a class="btn btn-line" href="https://github.com/Meentv" target="_blank" rel="noopener">GitHub</a>
               <a class="btn btn-line" href="https://linkedin.com/in/alameen-ahmed-53b402429" target="_blank" rel="noopener">LinkedIn</a>
@@ -468,15 +283,21 @@
 
       <!-- ══════════════════════════ CONTACT ══════════════════════════ -->
       <section class="contact" id="contact" aria-labelledby="contact-title">
-        <p class="eyebrow mono">Next</p>
-        <h2 class="contact-title" id="contact-title">Let&rsquo;s build <em>something</em>.</h2>
-        <p class="contact-note">
-          Open to freelance projects, collaborations and full-time roles.
-          The fastest way to reach me is GitHub or LinkedIn.
-        </p>
-        <div class="contact-actions">
-          <a class="btn btn-solid" href="https://github.com/Meentv" target="_blank" rel="noopener">Start a conversation</a>
-          <a class="btn btn-line" href="#work">Back to the archive</a>
+        <div class="contact-media" aria-hidden="true">
+          <img src="assets/img/morrow.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="contact-scrim" aria-hidden="true"></div>
+        <div class="contact-inner">
+          <p class="eyebrow mono">Next</p>
+          <h2 class="contact-title" id="contact-title">Let&rsquo;s build <em>something</em>.</h2>
+          <p class="contact-note">
+            Open to freelance projects, collaborations and full-time roles.
+            The fastest way to reach me is GitHub or LinkedIn.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-solid btn-solid--light" href="https://github.com/Meentv" target="_blank" rel="noopener">Start a conversation</a>
+            <a class="btn btn-line btn-line--light" href="#top">Back to the start</a>
+          </div>
         </div>
       </section>
     </main>
@@ -487,23 +308,201 @@
       <a href="#top">Back to top ↑</a>
     </footer>
 
-    <!-- ══════════════════════════ DOCK ══════════════════════════ -->
-    <nav class="dock" id="dock" aria-label="Quick navigation">
-      <a class="dock-item" href="#top"><span class="dock-icon" aria-hidden="true">↑</span><span class="dock-label">Index</span></a>
-      <div class="dock-item dock-item--work">
-        <a href="#work"><span class="dock-icon" aria-hidden="true">✳</span><span class="dock-label">Work</span></a>
-        <div class="dock-flyout">
-          <p class="mono">Jump to a project</p>
-          <ul>
-            <li><a href="#work" data-jump="meentv"><img src="assets/img/meentv.jpg" alt="" loading="lazy" /><span class="mono">01 MeenTV</span></a></li>
-            <li><a href="#work" data-jump="veyora"><img src="assets/img/veyora.jpg" alt="" loading="lazy" /><span class="mono">02 Veyora</span></a></li>
-            <li><a href="#work" data-jump="cosmos"><img src="assets/img/cosmos.jpg" alt="" loading="lazy" /><span class="mono">03 Meen Cosmos</span></a></li>
-            <li><a href="#work" data-jump="ninetyfall"><img src="assets/img/ninetyfall.jpg" alt="" loading="lazy" /><span class="mono">04 Ninetyfall</span></a></li>
-            <li><a href="#work" data-jump="herbal"><img src="assets/img/herbal.jpg" alt="" loading="lazy" /><span class="mono">05 Nature&rsquo;s Herbal</span></a></li>
-            <li><a href="#work" data-jump="morrow"><img src="assets/img/morrow.jpg" alt="" loading="lazy" /><span class="mono">06 Morrow Coffee</span></a></li>
-          </ul>
+    <!-- ══════════════════════════ CASE STUDY SHEETS ══════════════════════════ -->
+    <div class="sheet-layer" id="sheetLayer" hidden>
+      <div class="sheet-backdrop" data-close-sheet></div>
+
+      <article class="sheet" id="sheet-meentv" role="dialog" aria-modal="true" aria-labelledby="sheet-title-meentv" hidden>
+        <header class="sheet-head">
+          <p class="mono">Case study — 01 / 06</p>
+          <h2 id="sheet-title-meentv">MeenTV</h2>
+          <button class="sheet-close mono" type="button" data-close-sheet aria-label="Close case study">Close ✕</button>
+        </header>
+        <div class="sheet-body">
+          <div class="sheet-spec">
+            <p class="spec-label mono">Technical spec</p>
+            <dl>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Language</dt><dd>JavaScript</dd></div>
+              <div><dt>Status</dt><dd>Shipped</dd></div>
+            </dl>
+          </div>
+          <div class="sheet-copy">
+            <p class="kicker mono">Case study — media</p>
+            <h3>Television, without the noise.</h3>
+            <p>MeenTV is my take on the streaming interface: a catalogue built to stay legible under heavy artwork, a player surface that recedes once you press play, and a layout that keeps its rhythm from phone to desktop.</p>
+            <p>Most of the work was restraint — fewer competing accents, one strong type hierarchy, and motion that only ever explains where something came from.</p>
+            <ul class="scope">
+              <li>Art direction &amp; layout system</li>
+              <li>Catalogue and player surfaces</li>
+              <li>Responsive breakpoints</li>
+            </ul>
+          </div>
         </div>
-      </div>
+      </article>
+
+      <article class="sheet" id="sheet-veyora" role="dialog" aria-modal="true" aria-labelledby="sheet-title-veyora" hidden>
+        <header class="sheet-head">
+          <p class="mono">Case study — 02 / 06</p>
+          <h2 id="sheet-title-veyora">Veyora Properties</h2>
+          <button class="sheet-close mono" type="button" data-close-sheet aria-label="Close case study">Close ✕</button>
+        </header>
+        <div class="sheet-body">
+          <div class="sheet-spec">
+            <p class="spec-label mono">Technical spec</p>
+            <dl>
+              <div><dt>Stack</dt><dd>React · Vite · CSS</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Language</dt><dd>JavaScript</dd></div>
+              <div><dt>Status</dt><dd><a href="https://veyora-properties.vercel.app" target="_blank" rel="noopener">Live</a></dd></div>
+            </dl>
+          </div>
+          <div class="sheet-copy">
+            <p class="kicker mono">Case study — real estate</p>
+            <h3>Property search that feels like a gallery.</h3>
+            <p>Veyora is a premium international property platform built with React and Vite — listings, galleries, search, saved favourites and enquiry flows.</p>
+            <p>The design problem was trust: a buyer has to feel the calibre of a home before they read a line of specification. So photography leads, the interface stays quiet, and every filter sits one glance away.</p>
+            <ul class="scope">
+              <li>Listings &amp; image galleries</li>
+              <li>Search, filters &amp; favourites</li>
+              <li>Enquiry flow</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet" id="sheet-cosmos" role="dialog" aria-modal="true" aria-labelledby="sheet-title-cosmos" hidden>
+        <header class="sheet-head">
+          <p class="mono">Case study — 03 / 06</p>
+          <h2 id="sheet-title-cosmos">Meen Cosmos</h2>
+          <button class="sheet-close mono" type="button" data-close-sheet aria-label="Close case study">Close ✕</button>
+        </header>
+        <div class="sheet-body">
+          <div class="sheet-spec">
+            <p class="spec-label mono">Technical spec</p>
+            <dl>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Concept &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Language</dt><dd>JavaScript</dd></div>
+              <div><dt>Status</dt><dd>Shipped</dd></div>
+            </dl>
+          </div>
+          <div class="sheet-copy">
+            <p class="kicker mono">Case study — space &amp; science</p>
+            <h3>A study of scale.</h3>
+            <p>Meen Cosmos is an editorial exploration of space told through physics rather than science fiction: refraction, distance and light doing the storytelling.</p>
+            <p>It is the most experimental of the set — a place to test typographic scale, long-form reading rhythm, and motion that stays out of the reader&rsquo;s way.</p>
+            <ul class="scope">
+              <li>Editorial layout &amp; grid</li>
+              <li>Long-form type system</li>
+              <li>Reveal &amp; motion detail</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet" id="sheet-ninetyfall" role="dialog" aria-modal="true" aria-labelledby="sheet-title-ninetyfall" hidden>
+        <header class="sheet-head">
+          <p class="mono">Case study — 04 / 06</p>
+          <h2 id="sheet-title-ninetyfall">Ninetyfall</h2>
+          <button class="sheet-close mono" type="button" data-close-sheet aria-label="Close case study">Close ✕</button>
+        </header>
+        <div class="sheet-body">
+          <div class="sheet-spec">
+            <p class="spec-label mono">Technical spec</p>
+            <dl>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Art direction &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Language</dt><dd>JavaScript</dd></div>
+              <div><dt>Status</dt><dd>Shipped</dd></div>
+            </dl>
+          </div>
+          <div class="sheet-copy">
+            <p class="kicker mono">Case study — brand &amp; motion</p>
+            <h3>A single page, with a pulse.</h3>
+            <p>Ninetyfall is an independent brand experience built as one continuous narrative — art direction, motion and copy working as a single gesture instead of a stack of sections.</p>
+            <p>The build leans on the browser&rsquo;s own timing: scroll-linked transitions and restrained easing, so the page feels alive without ever getting in the way of reading it.</p>
+            <ul class="scope">
+              <li>Art direction &amp; type</li>
+              <li>Scroll-linked motion</li>
+              <li>Single-page narrative</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet" id="sheet-herbal" role="dialog" aria-modal="true" aria-labelledby="sheet-title-herbal" hidden>
+        <header class="sheet-head">
+          <p class="mono">Case study — 05 / 06</p>
+          <h2 id="sheet-title-herbal">Nature&rsquo;s Herbal Remedies</h2>
+          <button class="sheet-close mono" type="button" data-close-sheet aria-label="Close case study">Close ✕</button>
+        </header>
+        <div class="sheet-body">
+          <div class="sheet-spec">
+            <p class="spec-label mono">Technical spec</p>
+            <dl>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Language</dt><dd>HTML</dd></div>
+              <div><dt>Status</dt><dd><a href="https://nature-s-herbal-remedies.vercel.app/" target="_blank" rel="noopener">Live</a></dd></div>
+            </dl>
+          </div>
+          <div class="sheet-copy">
+            <p class="kicker mono">Case study — commerce &amp; wellness</p>
+            <h3>Natural medicine, plainly presented.</h3>
+            <p>A responsive storefront for a herbal remedies brand: products organised by what they treat, filterable by category, and readable on the smallest phone in the room.</p>
+            <p>Built with plain HTML, CSS and JavaScript — no framework — because much of the audience is on a slow connection and the page has to arrive quickly.</p>
+            <ul class="scope">
+              <li>Category filtering</li>
+              <li>Responsive product grid</li>
+              <li>Zero-framework performance</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet" id="sheet-morrow" role="dialog" aria-modal="true" aria-labelledby="sheet-title-morrow" hidden>
+        <header class="sheet-head">
+          <p class="mono">Case study — 06 / 06</p>
+          <h2 id="sheet-title-morrow">Morrow Coffee Co.</h2>
+          <button class="sheet-close mono" type="button" data-close-sheet aria-label="Close case study">Close ✕</button>
+        </header>
+        <div class="sheet-body">
+          <div class="sheet-spec">
+            <p class="spec-label mono">Technical spec</p>
+            <dl>
+              <div><dt>Stack</dt><dd>React · Vite · TypeScript</dd></div>
+              <div><dt>Role</dt><dd>Design &amp; front-end</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Language</dt><dd>TypeScript</dd></div>
+              <div><dt>Status</dt><dd><a href="https://morrow-coffee-co-rosy.vercel.app" target="_blank" rel="noopener">Live</a></dd></div>
+            </dl>
+          </div>
+          <div class="sheet-copy">
+            <p class="kicker mono">Case study — hospitality &amp; commerce</p>
+            <h3>A coffee shop that behaves like a shop.</h3>
+            <p>Morrow Coffee Co. is a full storefront: a filterable menu, a cart that survives a refresh, a complete order flow and a private chef booking — built with React, Vite and TypeScript, with 3D product views.</p>
+            <p>The brief was warmth with discipline: editorial food photography, a menu that reads like a menu, and a checkout that never makes you think twice.</p>
+            <ul class="scope">
+              <li>Filterable menu &amp; cart state</li>
+              <li>Order flow &amp; chef booking</li>
+              <li>3D product views</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- ══════════════════════════ DOCK ══════════════════════════ -->
+    <nav class="dock" aria-label="Quick navigation">
+      <a class="dock-item" href="#top"><span class="dock-icon" aria-hidden="true">↑</span><span class="dock-label">Index</span></a>
+      <a class="dock-item" href="#meentv"><span class="dock-icon" aria-hidden="true">✳</span><span class="dock-label">Work</span></a>
       <a class="dock-item" href="#about"><span class="dock-icon" aria-hidden="true">◍</span><span class="dock-label">About</span></a>
       <a class="dock-item" href="#contact"><span class="dock-icon" aria-hidden="true">→</span><span class="dock-label">Contact</span></a>
       <a class="dock-item" href="https://github.com/Meentv" target="_blank" rel="noopener"><span class="dock-icon" aria-hidden="true">⌘</span><span class="dock-label">GitHub</span></a>
