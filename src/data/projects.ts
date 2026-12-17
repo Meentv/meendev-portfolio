@@ -158,7 +158,7 @@ export const projects: Project[] = [
     tech: ['JavaScript', 'Supabase'],
     live: 'https://hikmahhub.com.ng/',
     image: '/projects/hikmahhub.jpg',
-    detail: '/projects/hikmahhub-detail.jpg',
+    detail: '/projects/hikmahhub.jpg',
   },
   {
     slug: 'meza',
