@@ -99,7 +99,7 @@ export default function Hero() {
       >
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-12">
           <div className="col-span-2 md:col-span-7">
-            <p className="hero-fade label">Developer portfolio</p>
+            <p className="hero-fade label">01 / The arrival</p>
             <h1 className="display mt-6 text-[clamp(2.9rem,12vw,5rem)] uppercase md:text-[clamp(4rem,8.4vw,8.5rem)]">
               <span className="block overflow-hidden pb-[0.06em]">
                 <span className="hero-line block">I build</span>
