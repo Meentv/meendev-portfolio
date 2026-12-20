@@ -200,8 +200,9 @@ export function About() {
                 </p>
               </div>
               <p className="mt-4 max-w-lg text-sm leading-relaxed text-mist">
-                Two days of talks and demos on applied AI, and a useful reminder that most of the work is
-                understanding people, not only models.
+                Two days of talks and demos on applied AI. I attended as a participant, not as a speaker,
+                organiser or sponsor. The useful reminder was that most of the work is understanding people,
+                not only models.
               </p>
             </div>
 
@@ -216,13 +217,16 @@ export function About() {
                   className="aspect-[4/3] w-full object-cover object-top"
                 />
                 <div className="p-5">
-                  <p className="mono text-[0.55rem] text-cyan">Founder inspiration</p>
+                  <p className="mono text-[0.55rem] text-cyan">Personal inspiration</p>
                   <p className="mt-2 font-serif text-xl italic leading-snug text-white">
                     The biggest risk is not taking any risk.
                   </p>
                   <p className="mt-3 text-sm leading-relaxed text-mist">
-                    Mark Zuckerberg is my reference for founder level persistence: start before you feel
-                    ready, ship, learn from real users, keep going.
+                    Mark Zuckerberg is a personal reference for founder level persistence: start before you
+                    feel ready, ship, learn from real users, keep going.
+                  </p>
+                  <p className="mt-2 font-mono text-[0.5rem] uppercase leading-relaxed tracking-[0.14em] text-mist/70">
+                    No affiliation, endorsement or association
                   </p>
                 </div>
               </div>

@@ -1,25 +1,34 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const INTRO_DURATION = 2400;
-const EXIT_DURATION = 620;
+const INTRO_DURATION = 2600;
+const EXIT_DURATION = 700;
 
-const strip = 'MEENDEV / DEVELOP / DESIGN / DEPLOY / ';
+type BandProps = {
+  phrase: string;
+  direction: 'left' | 'right';
+  outline?: boolean;
+  size: string;
+  opacity?: string;
+  delay: string;
+};
 
-function Track({ direction, outline = false }: { direction: 'left' | 'right'; outline?: boolean }) {
-  const animation = direction === 'left' ? 'intro-track-left' : 'intro-track-right';
+function Band({ phrase, direction, outline = false, size, opacity = '', delay }: BandProps) {
   return (
-    <div className={`${animation} flex w-max items-center`}>
-      {[0, 1].map((half) => (
-        <span
-          key={half}
-          className={`whitespace-nowrap pr-8 text-[26vw] font-black leading-[0.8] tracking-[-0.05em] sm:text-[18vw] 2xl:text-[15vw] ${
-            outline ? 'text-transparent' : 'text-violet'
-          }`}
-          style={outline ? { WebkitTextStroke: '2px #5B2BFF' } : undefined}
-        >
-          {strip.repeat(2)}
-        </span>
-      ))}
+    <div className={`intro-band intro-band-${direction}`} style={{ animationDelay: delay }}>
+      <div className={`intro-track-${direction} flex w-max items-center`}>
+        {[0, 1].map((half) => (
+          <span
+            key={half}
+            aria-hidden="true"
+            className={`whitespace-nowrap pr-[0.35em] font-black leading-[0.82] tracking-[-0.04em] ${size} ${
+              outline ? 'text-transparent' : 'text-violet'
+            } ${opacity}`}
+            style={outline ? { WebkitTextStroke: '2px #5B2BFF' } : undefined}
+          >
+            {phrase}
+          </span>
+        ))}
+      </div>
     </div>
   );
 }
@@ -44,26 +53,40 @@ export function Intro({ onDone }: { onDone: () => void }) {
     <div
       role="region"
       aria-label="MEENDEV introduction"
-      className={`fixed inset-0 z-[100] overflow-hidden bg-cyan transition-[clip-path,transform] duration-[620ms] ease-[cubic-bezier(0.76,0,0.24,1)] ${
+      className={`fixed inset-0 z-[100] overflow-hidden bg-cyan transition-[clip-path,transform] duration-[700ms] ease-[cubic-bezier(0.76,0,0.24,1)] ${
         leaving ? 'intro-leaving pointer-events-none' : ''
       }`}
     >
       <div
         aria-hidden="true"
-        className="absolute inset-0 opacity-[0.13]"
+        className="absolute inset-0 opacity-[0.12]"
         style={{
           backgroundImage:
-            'repeating-linear-gradient(90deg, #5B2BFF 0, #5B2BFF 1px, transparent 1px, transparent 96px)',
+            'repeating-linear-gradient(90deg, #5B2BFF 0, #5B2BFF 1px, transparent 1px, transparent 112px)',
         }}
       />
 
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 flex -rotate-[7deg] scale-110 flex-col justify-center gap-[1.5vh]"
-      >
-        <Track direction="left" />
-        <Track direction="right" outline />
-        <Track direction="left" />
+      <div className="intro-stack absolute inset-0 flex -rotate-[7deg] scale-110 flex-col justify-center gap-[2.2vh]">
+        <Band
+          phrase="DEVELOP · DESIGN · DEPLOY · "
+          direction="left"
+          size="text-[clamp(2.4rem,10vw,7.5rem)]"
+          delay="0.05s"
+        />
+        <Band
+          phrase="MEENDEV · "
+          direction="right"
+          outline
+          size="text-[clamp(3rem,13.5vw,10rem)]"
+          delay="0.16s"
+        />
+        <Band
+          phrase="FRONTEND · BACKEND · PRODUCT · "
+          direction="left"
+          size="text-[clamp(1.5rem,5.6vw,4.2rem)]"
+          opacity="opacity-70"
+          delay="0.27s"
+        />
       </div>
 
       <div className="absolute inset-x-0 top-0 z-20 flex items-center justify-between gap-4 p-5 sm:p-8">

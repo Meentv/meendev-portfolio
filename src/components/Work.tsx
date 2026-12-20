@@ -163,8 +163,8 @@ export function Work() {
               <em className="font-serif font-normal italic text-cyan">not concepts.</em>
             </h2>
             <p className="lede max-w-sm">
-              Six products in use, each shown with the real desktop and phone interface. Open a case
-              study for the build decisions behind it.
+              Six products, five of them live, each shown with the real desktop and phone interface. Open
+              a case study for the build decisions behind it.
             </p>
           </div>
         </Reveal>
