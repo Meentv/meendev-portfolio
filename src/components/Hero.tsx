@@ -80,7 +80,6 @@ export function Hero() {
                   alt="Alameen Ahmed standing with folded arms"
                   width={900}
                   height={1183}
-                  fetchPriority="high"
                   className="h-[17.5rem] w-full object-cover object-[50%_12%] sm:h-[23rem] lg:h-[27rem]"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-950/90 to-transparent" />
