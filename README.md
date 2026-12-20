@@ -11,8 +11,10 @@
   <a href="https://wa.me/2349132798151">WhatsApp</a> ·
   <a href="https://github.com/Meentv">GitHub</a> ·
   <a href="https://www.linkedin.com/in/alameen-ahmed-53b402429/">LinkedIn</a> ·
-  <a href="public/cvs/Alameen-Ahmed-Frontend-CV.docx">Frontend CV</a> ·
-  <a href="public/cvs/Alameen-Ahmed-Full-Stack-CV.pdf">Full-stack CV</a>
+  <a href="public/cvs/Alameen-Ahmed-Frontend-CV.pdf">Frontend CV (PDF)</a> ·
+  <a href="public/cvs/Alameen-Ahmed-Frontend-CV.docx">Frontend CV (DOCX)</a> ·
+  <a href="public/cvs/Alameen-Ahmed-Full-Stack-CV.pdf">Full-stack CV (PDF)</a> ·
+  <a href="public/cvs/Alameen-Ahmed-Full-Stack-CV.docx">Full-stack CV (DOCX)</a>
 </p>
 
 <p align="center">
@@ -51,32 +53,32 @@ React · Vite · React Router · Three.js · React Three Fiber · Drei — **[Li
 ### 90 Fall Chess
 [<img src="public/images/projects/90-fall-chess/home-desktop.webp" alt="90 Fall Chess home page" width="760" />](https://90fall-chess.vercel.app/)
 
-A story-driven single-player chess game, installable as an app, with its own board and piece sets and a narrator that carries the match.
-React · Vite · TypeScript · PWA — **[Live site](https://90fall-chess.vercel.app/)**
+A story-driven single-player chess game with a real engine opponent, saved games and PGN review, installable for offline play.
+React · chess.js · Stockfish 19 WebAssembly · Web Workers · PWA — **[Live site](https://90fall-chess.vercel.app/)**
 
 ### Veyora Properties
 [<img src="public/images/projects/veyora-properties/home-desktop.webp" alt="Veyora Properties home page" width="760" />](https://veyora-properties.vercel.app/)
 
-A property discovery platform for browsing, filtering and comparing homes, built around galleries, favourites and enquiries.
-React · Vite · Tailwind CSS — **[Live site](https://veyora-properties.vercel.app/)**
+A property discovery platform with search, filters, detail pages, favourites, side-by-side comparison and recently viewed listings.
+React · React Router · Vite · CSS — **[Live site](https://veyora-properties.vercel.app/)**
 
 ### Cruz Gadgets
 [<img src="public/images/projects/cruz-gadgets/home-desktop.webp" alt="Cruz Gadgets home page" width="760" />](https://cruz-gadgets.vercel.app/)
 
-A gadget catalogue with a browser-based admin interface, so stock and listings can be managed without touching the code.
-React · Vite · TypeScript — **[Live site](https://cruz-gadgets.vercel.app/)**
+A customer-facing gadget catalogue with search, category filters, product detail and WhatsApp order requests, plus a browser-based admin interface for managing items.
+JavaScript · HTML · CSS · Web Storage — **[Live site](https://cruz-gadgets.vercel.app/)**
 
 ### Al-Hikmah Prep
 [<img src="public/images/projects/al-hikmah-prep/home-desktop.webp" alt="Al-Hikmah Prep home page" width="760" />](https://al-hikmahprep.vercel.app/)
 
-A university revision workspace with quizzes, mock examinations, flashcards and performance tracking.
-React · Vite · Tailwind CSS — **[Live site](https://al-hikmahprep.vercel.app/)**
+A revision workspace for university students: course resources, question banks, practice and mock exams, bookmarks, notes, flashcards and study progress.
+JavaScript · HTML · CSS · Web Storage — **[Live site](https://al-hikmahprep.vercel.app/)**
 
 ### Morrow Coffee Co.
 [<img src="public/images/projects/morrow-coffee/home-desktop.webp" alt="Morrow Coffee Co. home page" width="760" />](https://morrow-coffee-co-rosy.vercel.app/)
 
-A coffee storefront rebuild with a filterable menu, persistent cart, order journey and chef booking. Shared typed state keeps the cart and checkout in step.
-React · Vite · TypeScript · 3D product views — **[Development preview](https://morrow-coffee-co-rosy.vercel.app/)**
+A coffee storefront rebuild covering menu, shop, product detail, cart, checkout, journal, private chef and contact journeys. Shared typed state keeps the cart and checkout in step.
+React 19 · TypeScript · Vite · Tailwind CSS — **[Development preview](https://morrow-coffee-co-rosy.vercel.app/)**
 
 **Additional work:** [Nature's Herbal Remedies](https://nature-s-herbal-remedies.vercel.app/) — a responsive product landing page with a WhatsApp enquiry flow.
 
@@ -107,7 +109,7 @@ React · Vite · TypeScript · 3D product views — **[Development preview](http
 
 ## About this repository
 
-The site is a single-page React application: one page, five sections, real screenshots captured from every live project, a case study behind each build, and both CVs available from the navigation, the contact section and a floating button.
+The site is a single-page React application: one page, five sections, real screenshots captured from every live project, a case study behind each build covering the problem, intended users, solution, architecture, decisions and current limitations, and all four CV formats available from the navigation, the contact section and a floating button.
 
 - **Stack:** React 18, TypeScript, Vite 6, Tailwind CSS 3
 - **Content:** everything editable lives in `src/data/site.ts` — profile, CVs, projects, capabilities and experience

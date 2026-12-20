@@ -9,11 +9,30 @@ type Props = {
 
 export function CaseStudy({ project, onClose }: Props) {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!project) return;
+    const previouslyFocused = document.activeElement as HTMLElement | null;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
+      if (event.key === 'Escape') {
+        onClose();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const focusable = dialogRef.current?.querySelectorAll<HTMLElement>(
+        'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusable || focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     };
     document.addEventListener('keydown', onKey);
     const previous = document.body.style.overflow;
@@ -22,6 +41,7 @@ export function CaseStudy({ project, onClose }: Props) {
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = previous;
+      previouslyFocused?.focus?.();
     };
   }, [project, onClose]);
 
@@ -31,6 +51,7 @@ export function CaseStudy({ project, onClose }: Props) {
     <div className="fixed inset-0 z-[90] flex items-end justify-center sm:items-center sm:p-6">
       <div className="absolute inset-0 bg-navy-950/85 backdrop-blur-sm" onClick={onClose} aria-hidden="true" />
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby="case-study-title"
@@ -119,8 +140,19 @@ export function CaseStudy({ project, onClose }: Props) {
 
           <div className="mt-7 grid gap-6">
             <div>
-              <h3 className="mono text-[0.55rem] text-mist">Context</h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.context}</p>
+              <h3 className="mono text-[0.55rem] text-mist">The problem</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.problem}</p>
+            </div>
+
+            <div className="grid gap-6 sm:grid-cols-2">
+              <div>
+                <h3 className="mono text-[0.55rem] text-mist">Intended users</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.users}</p>
+              </div>
+              <div>
+                <h3 className="mono text-[0.55rem] text-mist">The solution</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.solution}</p>
+              </div>
             </div>
 
             <div>
@@ -135,13 +167,30 @@ export function CaseStudy({ project, onClose }: Props) {
               </ul>
             </div>
 
+            <div>
+              <h3 className="mono text-[0.55rem] text-mist">Architecture and technology</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.architecture}</p>
+            </div>
+
+            <div>
+              <h3 className="mono text-[0.55rem] text-mist">Implementation decisions</h3>
+              <ul className="mt-2 space-y-2">
+                {project.caseStudy.decisions.map((item) => (
+                  <li key={item} className="flex gap-2.5 text-sm leading-relaxed text-slate-200">
+                    <Icon name="chevron-right" className="mt-0.5 h-4 w-4 shrink-0 text-cyan" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
             <div className="grid gap-6 sm:grid-cols-2">
               <div>
-                <h3 className="mono text-[0.55rem] text-mist">The challenge</h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.challenge}</p>
+                <h3 className="mono text-[0.55rem] text-mist">Challenges</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.challenges}</p>
               </div>
               <div>
-                <h3 className="mono text-[0.55rem] text-mist">Current limits</h3>
+                <h3 className="mono text-[0.55rem] text-mist">Current limitations</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-200">{project.caseStudy.limits}</p>
               </div>
             </div>

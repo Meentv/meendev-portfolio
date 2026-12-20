@@ -144,19 +144,56 @@
   }
 }
 
+@keyframes intro-band-in-left {
+  from {
+    opacity: 0;
+    transform: translate3d(-6%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes intro-band-in-right {
+  from {
+    opacity: 0;
+    transform: translate3d(6%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.intro-band {
+  animation-duration: 0.75s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+  will-change: transform, opacity;
+}
+
+.intro-band-left {
+  animation-name: intro-band-in-left;
+}
+
+.intro-band-right {
+  animation-name: intro-band-in-right;
+}
+
 .intro-track-left {
-  animation: intro-track-left 18s linear infinite;
+  animation: intro-track-left 26s linear infinite;
   will-change: transform;
 }
 
 .intro-track-right {
-  animation: intro-track-right 24s linear infinite;
+  animation: intro-track-right 34s linear infinite;
   will-change: transform;
 }
 
 .intro-progress {
   transform-origin: left;
-  animation: intro-progress 2.4s linear forwards;
+  animation: intro-progress 2.6s linear forwards;
 }
 
 .intro-logo {
@@ -170,7 +207,15 @@
 
 .intro-leaving {
   clip-path: inset(0 0 100% 0);
-  transform: scale(1.03);
+  transform: scale(1.02);
+}
+
+.intro-leaving .intro-stack {
+  opacity: 0;
+  transform: scale(1.04);
+  transition:
+    opacity 0.45s ease,
+    transform 0.7s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
 /* Floating CV button */

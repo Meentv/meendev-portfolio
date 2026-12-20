@@ -100,7 +100,7 @@ export function CvFlyButton() {
         aria-haspopup="dialog"
         aria-expanded={open}
         aria-label="Open CV downloads"
-        className="group fixed left-0 top-0 z-[60] inline-flex items-center gap-2 rounded-full border border-cyan/40 bg-navy-900/90 px-4 py-3 text-white shadow-[0_12px_38px_-10px_rgba(60,231,245,0.55)] backdrop-blur-md transition-colors hover:border-cyan hover:bg-navy-800"
+        className="group fixed left-0 top-0 z-[45] inline-flex items-center gap-2 rounded-full border border-cyan/40 bg-navy-900/90 px-4 py-3 text-white shadow-[0_12px_38px_-10px_rgba(60,231,245,0.55)] backdrop-blur-md transition-colors hover:border-cyan hover:bg-navy-800"
         style={{ willChange: 'transform' }}
       >
         <span

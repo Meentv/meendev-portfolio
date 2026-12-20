@@ -33,6 +33,15 @@ export function Nav() {
   }, [cvOpen]);
 
   useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [menuOpen]);
+
+  useEffect(() => {
     let frame = 0;
     const onScroll = () => {
       cancelAnimationFrame(frame);
@@ -160,7 +169,12 @@ export function Nav() {
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center justify-between border border-white/10 px-3 py-2.5 text-sm text-slate-100"
                 >
-                  <span>{cv.label}</span>
+                  <span>
+                    <span className="block">{cv.label}</span>
+                    <span className="block font-mono text-[0.5rem] uppercase tracking-[0.14em] text-mist">
+                      {cv.detail}
+                    </span>
+                  </span>
                   <Icon name="download" className="h-4 w-4 text-cyan" />
                 </a>
               ))}
