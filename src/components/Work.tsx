@@ -4,28 +4,33 @@ import { Icon } from './Icon';
 import { Reveal } from './Reveal';
 import { CaseStudy } from './CaseStudy';
 
-function ProjectCard({ project, onOpen }: { project: Project; onOpen: () => void }) {
+function ProjectMedia({ project }: { project: Project }) {
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-ink-800/60">
-      <div className="relative aspect-[16/10] overflow-hidden bg-ink-700">
-        <img
-          src={project.shots.desktop}
-          alt={`${project.name} home page on desktop`}
-          width={1440}
-          height={900}
-          loading="lazy"
-          decoding="async"
-          className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
-        />
-        <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-ink-950/85 px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-slate-100 backdrop-blur">
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${
-              project.status === 'Live' ? 'bg-emerald-400' : 'bg-amber-400'
-            }`}
+    <div>
+      <div className="relative pb-8">
+        <div className="border border-white/10 bg-navy-800">
+          <div className="flex h-7 items-center gap-2 border-b border-white/10 px-3">
+            <span className="flex gap-1">
+              <span className="h-1.5 w-1.5 rounded-full bg-white/25" />
+              <span className="h-1.5 w-1.5 rounded-full bg-white/25" />
+              <span className="h-1.5 w-1.5 rounded-full bg-cyan/70" />
+            </span>
+            <span className="ml-1 truncate font-mono text-[0.5rem] uppercase tracking-[0.14em] text-mist">
+              {project.live.replace('https://', '').replace(/\/$/, '')}
+            </span>
+          </div>
+          <img
+            src={project.shots.desktop}
+            alt={`${project.name} home page on desktop`}
+            width={1440}
+            height={900}
+            loading="lazy"
+            decoding="async"
+            className="aspect-[16/10] w-full object-cover object-top"
           />
-          {project.status}
-        </span>
-        <div className="absolute bottom-3 right-3 hidden w-[21%] max-w-[92px] overflow-hidden rounded-[0.45rem] border-2 border-ink-950 shadow-xl shadow-black/50 sm:block">
+        </div>
+
+        <div className="absolute bottom-0 right-3 w-[26%] max-w-[112px] border border-white/15 bg-navy-900 shadow-2xl shadow-black/60 sm:w-[20%] sm:max-w-[104px]">
           <img
             src={project.shots.mobile}
             alt={`${project.name} on a phone screen`}
@@ -33,45 +38,107 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: () => void
             height={844}
             loading="lazy"
             decoding="async"
-            className="h-full w-full object-cover object-top"
+            className="aspect-[9/19] w-full object-cover object-top"
           />
         </div>
       </div>
 
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <p className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-accent-soft">
-          {project.purpose}
-        </p>
-        <h3 className="mt-2 text-xl font-semibold tracking-tight text-white">{project.name}</h3>
-        <p className="mt-3 text-sm leading-relaxed text-mist">{project.summary}</p>
-
-        <ul className="mt-4 flex flex-wrap gap-1.5" aria-label={`${project.name} technologies`}>
-          {project.tech.map((tech) => (
-            <li key={tech} className="chip">
-              {tech}
+      {project.shots.detail && project.shots.detail.length > 0 && (
+        <ul className="mt-4 flex flex-wrap gap-3">
+          {project.shots.detail.map((shot) => (
+            <li key={shot.src} className="w-[calc(50%-0.375rem)]">
+              <div className="overflow-hidden border border-white/10 bg-navy-800">
+                <img
+                  src={shot.src}
+                  alt={`${project.name} ${shot.label}`}
+                  width={800}
+                  height={500}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full object-cover object-top"
+                />
+              </div>
+              <span className="mt-1.5 block font-mono text-[0.5rem] uppercase tracking-[0.14em] text-mist">
+                {shot.label}
+              </span>
             </li>
           ))}
         </ul>
+      )}
+    </div>
+  );
+}
 
-        <div className="mt-5 flex flex-wrap items-center gap-3 pt-1">
+function ProjectRow({
+  project,
+  index,
+  onOpen,
+}: {
+  project: Project;
+  index: number;
+  onOpen: () => void;
+}) {
+  const mediaFirst = index % 2 === 1;
+
+  return (
+    <article className="grid gap-8 border-t border-white/10 py-10 sm:py-14 lg:grid-cols-12 lg:gap-10">
+      <div className={`lg:col-span-5 ${mediaFirst ? 'lg:order-2' : ''}`}>
+        <div className="flex items-center justify-between gap-4">
+          <span className="font-mono text-[0.62rem] uppercase tracking-[0.2em] text-cyan">
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <span className="inline-flex items-center gap-1.5 font-mono text-[0.55rem] uppercase tracking-[0.16em] text-mist">
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${
+                project.status === 'Live' ? 'bg-cyan' : 'bg-amber-400'
+              }`}
+            />
+            {project.status}
+          </span>
+        </div>
+
+        <h3 className="display mt-3 text-[1.9rem] sm:text-[2.4rem]">{project.name}</h3>
+        <p className="mt-2 font-mono text-[0.58rem] uppercase leading-relaxed tracking-[0.14em] text-blue-soft">
+          {project.purpose}
+        </p>
+        <p className="mt-4 text-[0.94rem] leading-relaxed text-mist">{project.summary}</p>
+
+        <dl className="mt-6 space-y-4">
+          <div>
+            <dt className="mono text-[0.55rem] text-mist">My contribution</dt>
+            <dd className="mt-1.5 text-sm leading-relaxed text-slate-200">{project.contribution}</dd>
+          </div>
+          <div>
+            <dt className="mono text-[0.55rem] text-mist">Stack</dt>
+            <dd className="mt-2 flex flex-wrap gap-x-3 gap-y-1.5">
+              {project.tech.map((tech) => (
+                <span key={tech} className="font-mono text-[0.62rem] uppercase tracking-[0.1em] text-slate-300">
+                  {tech}
+                </span>
+              ))}
+            </dd>
+          </div>
+        </dl>
+
+        <div className="mt-6 flex flex-wrap items-center gap-3">
           <a
             href={project.live}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-white underline decoration-white/25 underline-offset-4 transition-colors hover:decoration-accent-soft"
+            className="btn-primary px-4 py-2.5"
           >
             Live preview
             <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
           </a>
-          <button
-            type="button"
-            onClick={onOpen}
-            className="ml-auto inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3.5 py-1.5 text-xs font-semibold text-slate-200 transition-colors hover:border-white/35 hover:bg-white/5"
-          >
+          <button type="button" onClick={onOpen} className="btn-ghost px-4 py-2.5">
             Case study
-            <Icon name="chevron-right" className="h-3 w-3" />
+            <Icon name="chevron-right" className="h-3.5 w-3.5" />
           </button>
         </div>
+      </div>
+
+      <div className={`lg:col-span-7 ${mediaFirst ? 'lg:order-1' : ''}`}>
+        <ProjectMedia project={project} />
       </div>
     </article>
   );
@@ -81,36 +148,42 @@ export function Work() {
   const [active, setActive] = useState<Project | null>(null);
 
   return (
-    <section id="work" className="section border-t border-white/[0.07]">
+    <section id="work" className="section">
       <div className="shell">
         <Reveal>
-          <p className="eyebrow">Selected work</p>
-          <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <h2 className="h2 max-w-2xl">Products built, shipped and still being improved.</h2>
+          <div className="flex items-center gap-4">
+            <span className="mono text-cyan">02</span>
+            <span className="h-px flex-1 bg-white/10" />
+            <span className="mono text-mist">Selected work</span>
+          </div>
+          <div className="mt-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+            <h2 className="h2 max-w-2xl">
+              Shipped work,
+              <br />
+              <em className="font-serif font-normal italic text-cyan">not concepts.</em>
+            </h2>
             <p className="lede max-w-sm">
-              Six projects, with the real interface on desktop and on a phone. Every status label
-              reflects the current deployment.
+              Six products in use, each shown with the real desktop and phone interface. Open a case
+              study for the build decisions behind it.
             </p>
           </div>
         </Reveal>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-10 sm:mt-14">
           {projects.map((project, index) => (
-            <Reveal key={project.slug} delay={index % 2 === 0 ? 0 : 60}>
-              <ProjectCard project={project} onOpen={() => setActive(project)} />
+            <Reveal key={project.slug} delay={index % 2 === 0 ? 0 : 40}>
+              <ProjectRow project={project} index={index} onOpen={() => setActive(project)} />
             </Reveal>
           ))}
         </div>
 
-        <Reveal className="mt-10">
-          <div className="flex flex-col gap-4 rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <Reveal>
+          <div className="flex flex-col gap-4 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-mist">
-                Additional work
-              </p>
+              <p className="mono text-[0.55rem] text-mist">Additional work</p>
               {additionalWork.map((item) => (
                 <div key={item.name} className="mt-2">
-                  <p className="text-base font-semibold text-white">{item.name}</p>
+                  <p className="text-lg font-semibold text-white">{item.name}</p>
                   <p className="mt-1 max-w-xl text-sm text-mist">{item.detail}</p>
                 </div>
               ))}
@@ -121,10 +194,10 @@ export function Work() {
                 href={item.live}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-ghost shrink-0 text-sm"
+                className="btn-ghost shrink-0"
               >
                 Live preview
-                <Icon name="arrow-up-right" className="h-4 w-4" />
+                <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
               </a>
             ))}
           </div>

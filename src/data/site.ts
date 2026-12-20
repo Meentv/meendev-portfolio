@@ -1,7 +1,7 @@
 export const site = {
   name: 'MEENDEV',
   owner: 'Alameen Ahmed',
-  role: 'Full-Stack Developer | Problem Solver',
+  role: 'Full-Stack Developer | Frontend Developer | Problem Solver',
   tagline: 'Develop. Design. Deploy.',
   location: 'Ilorin, Kwara State, Nigeria',
   email: 'alameenahmed588@gmail.com',
@@ -32,9 +32,14 @@ export type Project = {
   purpose: string;
   status: 'Live' | 'Development preview';
   summary: string;
+  contribution: string;
   tech: string[];
   live: string;
-  shots: { desktop: string; mobile: string };
+  shots: {
+    desktop: string;
+    mobile: string;
+    detail?: { src: string; label: string }[];
+  };
   caseStudy: {
     context: string;
     role: string[];
@@ -48,6 +53,8 @@ export const projects: Project[] = [
     slug: 'meen-cosmos',
     name: 'MEEN Cosmos',
     purpose: 'Interactive astronomy atlas and 3D Solar System',
+    contribution:
+      'Built the multi-route React application and the lazy-loaded 3D Solar System, then kept a written path for visitors without WebGL.',
     status: 'Live',
     summary:
       'An independent expedition atlas of the universe. Written atlas routes, mission records and quizzes sit beside a real-time 3D Solar System that loads only when a visitor asks for it.',
@@ -56,6 +63,7 @@ export const projects: Project[] = [
     shots: {
       desktop: '/images/projects/meen-cosmos/home-desktop.webp',
       mobile: '/images/projects/meen-cosmos/home-mobile.webp',
+      detail: [{ src: '/images/projects/meen-cosmos/detail-1.webp', label: 'Planets and moons index' }],
     },
     caseStudy: {
       context:
@@ -76,6 +84,8 @@ export const projects: Project[] = [
     slug: '90-fall-chess',
     name: '90 Fall Chess',
     purpose: 'Story-driven single-player chess, installable as an app',
+    contribution:
+      'Implemented game state and legal moves, ran Stockfish in a Web Worker and made the app installable for offline play.',
     status: 'Live',
     summary:
       'A single-player chess experience with a story thread, a real engine opponent and game review. Games persist in the browser and the app installs for offline play.',
@@ -84,6 +94,7 @@ export const projects: Project[] = [
     shots: {
       desktop: '/images/projects/90-fall-chess/home-desktop.webp',
       mobile: '/images/projects/90-fall-chess/home-mobile.webp',
+      detail: [{ src: '/images/projects/90-fall-chess/detail-1.webp', label: 'Game setup and board' }],
     },
     caseStudy: {
       context:
@@ -104,6 +115,8 @@ export const projects: Project[] = [
     slug: 'veyora-properties',
     name: 'Veyora Properties',
     purpose: 'Property discovery platform for browsing and comparison',
+    contribution:
+      'Built the browsing interface, search and filters, plus comparison and recently viewed state that follows a visitor across routes.',
     status: 'Live',
     summary:
       'A responsive property discovery experience with search, filters, detail pages, favourites, side-by-side comparison and recently viewed listings.',
@@ -112,6 +125,7 @@ export const projects: Project[] = [
     shots: {
       desktop: '/images/projects/veyora-properties/home-desktop.webp',
       mobile: '/images/projects/veyora-properties/home-mobile.webp',
+      detail: [{ src: '/images/projects/veyora-properties/detail-1.webp', label: 'Property search and filters' }],
     },
     caseStudy: {
       context:
@@ -132,6 +146,8 @@ export const projects: Project[] = [
     slug: 'cruz-gadgets',
     name: 'Cruz Gadgets',
     purpose: 'Gadget catalogue with a browser-based admin interface',
+    contribution:
+      'Built the storefront, the WhatsApp order flow and a browser-based admin interface for managing catalogue items.',
     status: 'Live',
     summary:
       'A customer-facing gadget catalogue with search, category filters, product detail and WhatsApp order requests, plus an admin interface for managing catalogue items.',
@@ -140,6 +156,7 @@ export const projects: Project[] = [
     shots: {
       desktop: '/images/projects/cruz-gadgets/home-desktop.webp',
       mobile: '/images/projects/cruz-gadgets/home-mobile.webp',
+      detail: [{ src: '/images/projects/cruz-gadgets/detail-1.webp', label: 'Product catalogue' }],
     },
     caseStudy: {
       context:
@@ -159,6 +176,8 @@ export const projects: Project[] = [
     slug: 'al-hikmah-prep',
     name: 'Al-Hikmah Prep',
     purpose: 'University revision and learning workspace',
+    contribution:
+      'Built the revision workspace end to end: question banks, practice and mock exams, bookmarks and locally stored study progress.',
     status: 'Live',
     summary:
       'A revision workspace for university students: course resources, question banks, practice and mock exams, bookmarks, notes, flashcards and study progress.',
@@ -167,6 +186,7 @@ export const projects: Project[] = [
     shots: {
       desktop: '/images/projects/al-hikmah-prep/home-desktop.webp',
       mobile: '/images/projects/al-hikmah-prep/home-mobile.webp',
+      detail: [{ src: '/images/projects/al-hikmah-prep/detail-1.webp', label: 'Mock examinations' }],
     },
     caseStudy: {
       context:
@@ -187,6 +207,8 @@ export const projects: Project[] = [
     slug: 'morrow-coffee',
     name: 'Morrow Coffee Co.',
     purpose: 'Coffee storefront rebuild with full ordering journeys',
+    contribution:
+      'Rebuilt the storefront in React 19 with menu, shop, cart and checkout journeys, covered by automated tests.',
     status: 'Development preview',
     summary:
       'A React 19 storefront rebuild covering menu, shop, product detail, cart, checkout, journal, private chef and contact journeys. Form delivery is still mocked while credentials are pending.',
@@ -195,6 +217,7 @@ export const projects: Project[] = [
     shots: {
       desktop: '/images/projects/morrow-coffee/home-desktop.webp',
       mobile: '/images/projects/morrow-coffee/home-mobile.webp',
+      detail: [{ src: '/images/projects/morrow-coffee/detail-1.webp', label: 'Menu and ordering' }],
     },
     caseStudy: {
       context:

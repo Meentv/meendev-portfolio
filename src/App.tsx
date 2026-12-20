@@ -9,7 +9,7 @@ import { Intro } from './components/Intro';
 import { Nav } from './components/Nav';
 import { Work } from './components/Work';
 
-const INTRO_KEY = 'meendev-intro-seen';
+const INTRO_KEY = 'meendev-intro-v2';
 
 function shouldSkipIntro() {
   if (typeof window === 'undefined') return true;
@@ -25,12 +25,10 @@ export default function App() {
   const [introDone, setIntroDone] = useState(shouldSkipIntro);
 
   useEffect(() => {
-    if (!introDone) return;
-    document.body.style.overflow = '';
-  }, [introDone]);
-
-  useEffect(() => {
     if (!introDone) document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = '';
+    };
   }, [introDone]);
 
   const finishIntro = () => {
@@ -47,11 +45,11 @@ export default function App() {
       {!introDone && <Intro onDone={finishIntro} />}
       <a
         href="#work"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[110] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[110] focus:bg-cyan focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:uppercase focus:tracking-[0.16em] focus:text-navy-950"
       >
         Skip to content
       </a>
-      <div className="min-h-screen bg-ink-950">
+      <div className="min-h-screen bg-navy-950">
         <Nav />
         <main>
           <Hero />

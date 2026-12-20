@@ -4,22 +4,27 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: {
-          950: '#05080F',
-          900: '#080D19',
-          800: '#0C1424',
-          700: '#121C30',
+        navy: {
+          950: '#040A17',
+          900: '#071021',
+          800: '#0B1830',
+          700: '#122444',
         },
-        accent: {
-          DEFAULT: '#3B7BFF',
-          soft: '#7EA6FF',
+        blue: {
+          DEFAULT: '#2E5BFF',
+          soft: '#8AA4FF',
+          deep: '#1B3AC7',
         },
-        violet: '#6D28D9',
-        cyan: '#16D9E3',
-        mist: '#8FA0BC',
+        cyan: {
+          DEFAULT: '#3CE7F5',
+          deep: '#00C2D6',
+        },
+        violet: '#5B2BFF',
+        mist: '#93A4C4',
       },
       fontFamily: {
         sans: [
+          '"Inter Tight"',
           'ui-sans-serif',
           'system-ui',
           '-apple-system',
@@ -29,9 +34,30 @@ export default {
           'Arial',
           'sans-serif',
         ],
+        serif: ['"Instrument Serif"', 'Iowan Old Style', 'Georgia', 'serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       maxWidth: {
-        page: '76rem',
+        page: '78rem',
+      },
+      keyframes: {
+        'marquee-left': {
+          from: { transform: 'translate3d(0, 0, 0)' },
+          to: { transform: 'translate3d(-50%, 0, 0)' },
+        },
+        'marquee-right': {
+          from: { transform: 'translate3d(-50%, 0, 0)' },
+          to: { transform: 'translate3d(0, 0, 0)' },
+        },
+        'line-in': {
+          from: { transform: 'scaleX(0)' },
+          to: { transform: 'scaleX(1)' },
+        },
+      },
+      animation: {
+        'marquee-left': 'marquee-left 26s linear infinite',
+        'marquee-right': 'marquee-right 34s linear infinite',
+        'line-in': 'line-in 1.2s cubic-bezier(0.16, 1, 0.3, 1) both',
       },
     },
   },

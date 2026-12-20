@@ -4,41 +4,55 @@ import { Reveal } from './Reveal';
 
 export function Capabilities() {
   return (
-    <section id="capabilities" className="section border-t border-white/[0.07]">
+    <section id="capabilities" className="section">
       <div className="shell">
         <Reveal>
-          <p className="eyebrow">What I build</p>
-          <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <h2 className="h2 max-w-xl">Frontend first, with the full stack in view.</h2>
+          <div className="flex items-center gap-4">
+            <span className="mono text-cyan">03</span>
+            <span className="h-px flex-1 bg-white/10" />
+            <span className="mono text-mist">Capabilities</span>
+          </div>
+          <div className="mt-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+            <h2 className="h2 max-w-2xl">
+              Frontend first,
+              <br />
+              <em className="font-serif font-normal italic text-cyan">full stack in view.</em>
+            </h2>
             <p className="lede max-w-sm">
-              Frontend engineering is my strongest area. The backend list is work in progress, marked
-              honestly.
+              A working toolkit, not a wish list. Anything still in progress is labelled as such.
             </p>
           </div>
         </Reveal>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2">
+        <div className="mt-10 border-t border-white/10 sm:mt-14">
           {capabilities.map((group, index) => (
-            <Reveal key={group.title} delay={index * 50}>
-              <div className="card h-full p-5 sm:p-6">
-                <div className="flex items-center gap-3">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-accent-soft">
-                    <Icon name={group.icon} className="h-4 w-4" />
+            <Reveal key={group.title} delay={index * 40}>
+              <div className="grid gap-4 border-b border-white/10 py-6 sm:py-7 lg:grid-cols-12 lg:items-start lg:gap-8">
+                <div className="flex items-start gap-4 lg:col-span-4">
+                  <span className="font-mono text-[0.6rem] uppercase tracking-[0.18em] text-cyan">
+                    {String(index + 1).padStart(2, '0')}
                   </span>
-                  <h3 className="text-base font-semibold text-white">{group.title}</h3>
-                  <span
-                    className={`ml-auto rounded-full px-2 py-0.5 text-[0.6rem] font-semibold uppercase tracking-[0.1em] ${
-                      group.note === 'Currently deepening'
-                        ? 'bg-amber-400/10 text-amber-300'
-                        : 'bg-accent/10 text-accent-soft'
-                    }`}
-                  >
-                    {group.note}
-                  </span>
+                  <div>
+                    <h3 className="flex items-center gap-2 text-lg font-semibold text-white">
+                      <Icon name={group.icon} className="h-4 w-4 text-blue-soft" />
+                      {group.title}
+                    </h3>
+                    <p
+                      className={`mt-1.5 font-mono text-[0.52rem] uppercase tracking-[0.14em] ${
+                        group.note === 'Currently deepening' ? 'text-amber-300' : 'text-mist'
+                      }`}
+                    >
+                      {group.note}
+                    </p>
+                  </div>
                 </div>
-                <ul className="mt-4 flex flex-wrap gap-1.5">
+
+                <ul className="flex flex-wrap gap-x-6 gap-y-2 lg:col-span-8 lg:pt-1.5">
                   {group.items.map((item) => (
-                    <li key={item} className="chip">
+                    <li
+                      key={item}
+                      className="font-mono text-[0.68rem] uppercase tracking-[0.08em] text-slate-300"
+                    >
                       {item}
                     </li>
                   ))}

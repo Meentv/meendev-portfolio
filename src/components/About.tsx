@@ -2,120 +2,146 @@ import { projects, site } from '../data/site';
 import { Icon } from './Icon';
 import { Reveal } from './Reveal';
 
-const strip = projects.slice(0, 3);
+const previews = projects.slice(0, 3);
+
+const toolkit = [
+  {
+    label: 'Daily',
+    items: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'React Router', 'Git'],
+  },
+  {
+    label: 'Working knowledge',
+    items: ['Three.js', 'React Three Fiber', 'Supabase', 'PostgreSQL', 'Playwright', 'PWA'],
+  },
+];
 
 export function About() {
   return (
-    <section id="about" className="section border-t border-white/[0.07]">
+    <section id="about" className="section">
       <div className="shell">
         <Reveal>
-          <p className="eyebrow">About me</p>
-          <h2 className="h2 mt-3 max-w-2xl">I like understanding the problem before choosing the build.</h2>
+          <div className="flex items-center gap-4">
+            <span className="mono text-cyan">04</span>
+            <span className="h-px flex-1 bg-white/10" />
+            <span className="mono text-mist">About</span>
+          </div>
+          <h2 className="h2 mt-6 max-w-3xl">
+            I like the problem
+            <br />
+            <em className="font-serif font-normal italic text-cyan">before the build.</em>
+          </h2>
         </Reveal>
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
-          <Reveal className="order-2 lg:order-1">
-            <div className="space-y-4 text-[0.98rem] leading-relaxed text-slate-200">
-              <p>
-                I am {site.owner}, a developer and problem solver interested in building useful digital
-                products. I work across frontend interfaces, application logic and data integrations, and I
-                enjoy understanding the problem behind a product before deciding how to build it.
-              </p>
-              <p>
-                My strongest experience is in frontend development, and I am continuing to deepen my backend
-                engineering skills through practical projects. Most of what I know comes from shipping
-                things people can open in a browser: an astronomy atlas, a chess app that installs on a
-                phone, a property browsing platform, a university revision workspace.
-              </p>
-              <p>
-                I am studying Computer Science at Al-Hikmah University in Ilorin, and I work with other
-                developers on product engagements where I take frontend and UI/UX ownership.
-              </p>
-            </div>
+        <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:gap-12">
+          <Reveal className="lg:col-span-5">
+            <figure className="relative">
+              <div
+                aria-hidden="true"
+                className="absolute -left-3 -top-3 h-20 w-20 border-l border-t border-cyan/60"
+              />
+              <div className="relative overflow-hidden border border-white/10 bg-navy-800">
+                <img
+                  src="/images/portrait-folded-arms.webp"
+                  alt="Alameen Ahmed standing with folded arms"
+                  width={900}
+                  height={1183}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full object-cover object-top"
+                />
+              </div>
+              <figcaption className="mt-3 flex items-center justify-between gap-3 font-mono text-[0.55rem] uppercase tracking-[0.16em] text-mist">
+                <span>{site.owner}, Ilorin</span>
+                <span className="text-cyan">{site.tagline}</span>
+              </figcaption>
+            </figure>
 
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <div className="card p-5">
-                <div className="flex items-center gap-2 text-accent-soft">
-                  <Icon name="graduation-cap" className="h-4 w-4" />
-                  <span className="text-[0.65rem] font-semibold uppercase tracking-[0.16em]">Education</span>
-                </div>
-                <p className="mt-3 text-sm font-semibold text-white">B.Sc. Computer Science</p>
-                <p className="mt-1 text-sm text-mist">Al-Hikmah University, Ilorin</p>
-                <p className="mt-2 text-xs text-mist">2025 to 2029 expected. 200 level, CGPA 3.57/5.00.</p>
+            <div className="mt-6 border border-white/10 p-5">
+              <div className="flex items-center gap-2 text-cyan">
+                <Icon name="graduation-cap" className="h-4 w-4" />
+                <span className="mono text-[0.55rem]">Education</span>
               </div>
-              <div className="card p-5">
-                <div className="flex items-center gap-2 text-accent-soft">
-                  <Icon name="link" className="h-4 w-4" />
-                  <span className="text-[0.65rem] font-semibold uppercase tracking-[0.16em]">Profiles</span>
-                </div>
-                <div className="mt-3 flex flex-col gap-2">
-                  <a
-                    href={site.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-slate-200 underline decoration-white/20 underline-offset-4 hover:decoration-accent-soft"
-                  >
-                    GitHub, github.com/Meentv
-                    <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
-                  </a>
-                  <a
-                    href={site.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-slate-200 underline decoration-white/20 underline-offset-4 hover:decoration-accent-soft"
-                  >
-                    LinkedIn, Alameen Ahmed
-                    <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
-                  </a>
-                </div>
-                <p className="mt-3 text-xs text-mist">
-                  Source code and technical notes live on the GitHub profile.
-                </p>
-              </div>
+              <p className="mt-3 text-sm font-semibold text-white">B.Sc. Computer Science</p>
+              <p className="mt-1 text-sm text-mist">Al-Hikmah University, Ilorin</p>
+              <p className="mt-2 font-mono text-[0.58rem] uppercase leading-relaxed tracking-[0.12em] text-mist">
+                2025 to 2029 expected / 200 level / CGPA 3.57 of 5.00
+              </p>
             </div>
           </Reveal>
 
-          <Reveal className="order-1 lg:order-2" delay={80}>
-            <div className="overflow-hidden rounded-[1.4rem] border border-white/10 bg-ink-800">
-              <img
-                src="/images/portrait-studio.webp"
-                alt="Alameen Ahmed in a studio portrait"
-                width={720}
-                height={900}
-                loading="lazy"
-                className="h-full w-full object-cover"
-              />
+          <Reveal delay={80} className="lg:col-span-7">
+            <div className="space-y-4 text-[0.98rem] leading-relaxed text-slate-200">
+              <p>
+                I am {site.owner}, a full-stack developer and problem solver from Ilorin, Kwara State. I
+                care about how an interface feels in the hand: the spacing, the speed, the moment a
+                product stops feeling like software and starts feeling obvious.
+              </p>
+              <p>
+                Most of what I know comes from shipping things people can open in a browser: an astronomy
+                atlas, a chess app that installs on a phone, a property platform, a revision workspace for
+                university students. Each one taught me something the last one could not.
+              </p>
+              <p>
+                I study Computer Science at Al-Hikmah University, Ilorin, and work with other developers on
+                product engagements where I take frontend and UI/UX ownership. Frontend is my strongest
+                ground. I am deepening the backend side in public, through the projects on this page.
+              </p>
             </div>
-            <p className="mt-3 text-xs text-mist">
-              {site.owner}, Ilorin. {site.tagline}
-            </p>
+
+            <blockquote className="mt-8 border-l-2 border-cyan pl-5">
+              <p className="font-serif text-2xl italic leading-snug text-white sm:text-3xl">
+                Understand the problem before choosing the build.
+              </p>
+              <footer className="mono mt-3 text-[0.55rem] text-mist">Working principle</footer>
+            </blockquote>
+
+            <div className="mt-8 grid gap-6 border-t border-white/10 pt-6 sm:grid-cols-2">
+              {toolkit.map((group) => (
+                <div key={group.label}>
+                  <p className="mono text-[0.55rem] text-cyan">{group.label}</p>
+                  <ul className="mt-3 space-y-1.5">
+                    {group.items.map((item) => (
+                      <li key={item} className="text-sm text-slate-300">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-6 flex flex-wrap gap-4">
+              <a href={site.github} target="_blank" rel="noopener noreferrer" className="link-quiet">
+                GitHub
+                <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
+              </a>
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="link-quiet">
+                LinkedIn
+                <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
+              </a>
+            </div>
           </Reveal>
         </div>
 
-        <Reveal className="mt-12">
-          <div className="rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 sm:p-6">
-            <div className="flex items-center justify-between gap-4">
-              <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-200">
-                A closer look at what I build
-              </h3>
-              <a
-                href="#work"
-                className="hidden items-center gap-1 text-xs font-semibold text-accent-soft hover:text-white sm:inline-flex"
-              >
-                All work
-                <Icon name="arrow-right" className="h-3.5 w-3.5" />
-              </a>
-            </div>
-            <ul className="mt-4 grid gap-4 sm:grid-cols-3">
-              {strip.map((project) => (
-                <li key={project.slug} className="flex items-center gap-3">
+        <Reveal className="mt-14 sm:mt-20">
+          <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:flex-row sm:items-end sm:justify-between">
+            <h3 className="text-lg font-semibold text-white">Project previews</h3>
+            <a href="#work" className="link-quiet text-xs">
+              See all six
+              <Icon name="arrow-right" className="h-3.5 w-3.5" />
+            </a>
+          </div>
+
+          <ul className="mt-6 grid gap-5 sm:grid-cols-3">
+            {previews.map((project, index) => (
+              <li key={project.slug} className="border border-white/10 bg-navy-900/40">
+                <div className="relative p-3 pb-8">
                   <img
                     src={project.shots.desktop}
                     alt={`${project.name} desktop preview`}
                     width={1440}
                     height={900}
                     loading="lazy"
-                    className="h-16 w-full max-w-[120px] rounded-md border border-white/10 object-cover object-top"
+                    className="aspect-[16/10] w-full border border-white/10 object-cover object-top"
                   />
                   <img
                     src={project.shots.mobile}
@@ -123,12 +149,83 @@ export function About() {
                     width={390}
                     height={844}
                     loading="lazy"
-                    className="h-16 w-9 shrink-0 rounded-md border border-white/10 object-cover object-top"
+                    className="absolute bottom-0 right-4 w-[22%] border border-white/20 bg-navy-950 shadow-xl shadow-black/60"
                   />
-                  <span className="text-xs text-mist">{project.name}</span>
-                </li>
-              ))}
-            </ul>
+                </div>
+                <div className="flex items-center justify-between gap-2 border-t border-white/10 px-3 py-2.5">
+                  <span className="text-sm text-slate-200">{project.name}</span>
+                  <span className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-cyan">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+
+        <Reveal className="mt-14 sm:mt-20">
+          <div className="flex items-center gap-4">
+            <span className="h-px flex-1 bg-white/10" />
+            <span className="mono text-mist">Beyond the build</span>
+            <span className="h-px flex-1 bg-white/10" />
+          </div>
+
+          <div className="mt-8 grid gap-6 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <div className="grid grid-cols-2 gap-3">
+                <img
+                  src="/images/summit-1.webp"
+                  alt="Stage and audience at Kwara AI Summit 2.0 in Ilorin"
+                  width={900}
+                  height={675}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full border border-white/10 object-cover"
+                />
+                <img
+                  src="/images/summit-2.webp"
+                  alt="Talk slide at Kwara AI Summit 2.0"
+                  width={900}
+                  height={675}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full border border-white/10 object-cover"
+                />
+              </div>
+              <div className="mt-3 flex items-center justify-between gap-3">
+                <p className="font-mono text-[0.55rem] uppercase tracking-[0.16em] text-cyan">
+                  Kwara AI Summit 2.0
+                </p>
+                <p className="font-mono text-[0.55rem] uppercase tracking-[0.16em] text-mist">
+                  Ilorin / December 2026
+                </p>
+              </div>
+              <p className="mt-4 max-w-lg text-sm leading-relaxed text-mist">
+                Two days of talks and demos on applied AI, and a useful reminder that most of the work is
+                understanding people, not only models.
+              </p>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="h-full border border-white/10 bg-navy-900/40">
+                <img
+                  src="/images/inspiration-1.webp"
+                  alt="Poster of Mark Zuckerberg with the line, the biggest risk is not taking any risk"
+                  width={736}
+                  height={920}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full object-cover object-top"
+                />
+                <div className="p-5">
+                  <p className="mono text-[0.55rem] text-cyan">Founder inspiration</p>
+                  <p className="mt-2 font-serif text-xl italic leading-snug text-white">
+                    The biggest risk is not taking any risk.
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-mist">
+                    Mark Zuckerberg is my reference for founder level persistence: start before you feel
+                    ready, ship, learn from real users, keep going.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </Reveal>
       </div>
