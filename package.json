@@ -1,5 +1,6 @@
 {
   "name": "meendev-portfolio",
+  "description": "MEENDEV portfolio: the personal site of Alameen Ahmed, a full-stack developer with a frontend focus. Selected work, case studies, capabilities and downloadable CVs.",
   "private": true,
   "version": "1.0.0",
   "type": "module",
