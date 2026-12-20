@@ -83,7 +83,8 @@ export function About() {
               <p>
                 I study Computer Science at Al-Hikmah University, Ilorin, and work with other developers on
                 product engagements where I take frontend and UI/UX ownership. Frontend is my strongest
-                ground. I am deepening the backend side in public, through the projects on this page.
+                ground at 2.1 years, with 6 months of backend work behind me, and I am deepening that side
+                in public through the projects on this page.
               </p>
             </div>
 

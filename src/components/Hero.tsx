@@ -62,8 +62,9 @@ export function Hero() {
 
             <Reveal delay={120}>
               <p className="mt-6 max-w-md text-[0.98rem] leading-relaxed text-mist sm:text-base">
-                I am {site.owner} (MEENDEV), a full-stack developer in Ilorin. I design and engineer
-                React products, from the first sketch to the deployed build.
+                I am {site.owner} (MEENDEV), a full-stack developer in Ilorin with 2.1 years in
+                frontend and 6 months in backend. I design and engineer React products, from the first
+                sketch to the deployed build.
               </p>
             </Reveal>
 

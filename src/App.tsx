@@ -10,16 +10,9 @@ import { Intro } from './components/Intro';
 import { Nav } from './components/Nav';
 import { Work } from './components/Work';
 
-const INTRO_KEY = 'meendev-intro-v2';
-
 function shouldSkipIntro() {
   if (typeof window === 'undefined') return true;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return true;
-  try {
-    return window.sessionStorage.getItem(INTRO_KEY) === '1';
-  } catch {
-    return false;
-  }
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
 export default function App() {
@@ -32,14 +25,7 @@ export default function App() {
     };
   }, [introDone]);
 
-  const finishIntro = () => {
-    try {
-      window.sessionStorage.setItem(INTRO_KEY, '1');
-    } catch {
-      // Session storage may be unavailable; the intro simply shows again.
-    }
-    setIntroDone(true);
-  };
+  const finishIntro = () => setIntroDone(true);
 
   return (
     <>
