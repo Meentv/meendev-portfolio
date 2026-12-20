@@ -3,6 +3,7 @@ import { About } from './components/About';
 import { Capabilities } from './components/Capabilities';
 import { Community } from './components/Community';
 import { Contact } from './components/Contact';
+import { CvFlyButton } from './components/CvFlyButton';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
 import { Intro } from './components/Intro';
@@ -61,6 +62,7 @@ export default function App() {
         </main>
         <Footer />
       </div>
+      <CvFlyButton />
     </>
   );
 }
